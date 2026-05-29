@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="SalesChatbot.API/SalesChatbot.API.csproj" />
+  <Project Path="SalesChatbot.Application/SalesChatbot.Application.csproj" />
+  <Project Path="SalesChatbot.Domain/SalesChatbot.Domain.csproj" />
+  <Project Path="SalesChatbot.Infrastructure/SalesChatbot.Infrastructure.csproj" />
+  <Project Path="SalesChatbot.Persistence/SalesChatbot.Persistence.csproj" />
+  <Project Path="SalesChatbot.UI/SalesChatbot.UI.csproj" />
+</Solution>
